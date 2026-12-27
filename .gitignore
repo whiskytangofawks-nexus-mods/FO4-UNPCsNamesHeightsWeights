@@ -11,3 +11,5 @@
 !/fomod/**
 !/.github/
 !/.github/**
+!/spec/
+!/spec/**
